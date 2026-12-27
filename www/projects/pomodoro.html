@@ -75,7 +75,7 @@
                     <p>
                         <a href="https://github.com/JazerBarclay/pomodoro-fx" target="_blank">View on Github</a>
                         <br>
-                        <a href="#">Try it out</a>
+                        <a href="https://github.com/JazerBarclay/pomodoro-fx/releases/latest" target="_blank">Download for Windows</a>
                     </p>
                 </div>
             </div>
@@ -83,7 +83,24 @@
 
         <section id="study">
             <div class="container">
-                <h2>How's that for a slice of fried bread!</h2>
+                <h2>A timer that stays out of the way</h2>
+                <p>PomodoroFX is a small desktop timer for creatives who often get into a flow state. It runs 25 minutes of work followed by a 5 minute break, and repeats until you stop it. I built version 1.0 over a few days in May 2021.</p>
+                <figure class="study-figure">
+                    <img src="../assets/images/pomodoro.png" alt="Four views of the timer: red when stopped, blue when working and green when resting" width="709" height="773" loading="lazy" />
+                    <figcaption>Stopped, working and resting, with dots tracking the session</figcaption>
+                </figure>
+                <h3>How it works</h3>
+                <ul>
+                    <li>The whole window changes colour, so you can tell the state at a glance: red for stopped, blue for working and green for resting</li>
+                    <li>A different sound plays when work starts, when a break starts and when you stop</li>
+                    <li>Dots along the top track the session</li>
+                    <li>The window stays on top of everything else, and you move it by dragging the time</li>
+                    <li>A pin locks it in place, and a corner button sends it to the bottom right of the screen</li>
+                </ul>
+                <h3>How it is built</h3>
+                <p>The code follows the model-view-controller pattern. The model runs the clock and tells the view when something has changed, and the controller passes on button presses.</p>
+                <p>The timer does not count down second by second. It stores the time the session should end and works out what is left from the system clock, so it does not drift if an update runs late.</p>
+                <p>The window has no standard title bar, so I drew the buttons and progress dots myself on JavaFX canvases.</p>
             </div>
         </section>
 
