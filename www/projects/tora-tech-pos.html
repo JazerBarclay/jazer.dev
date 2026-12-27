@@ -82,7 +82,7 @@
         <section id="study">
             <div class="container">
                 <h2>A till for a repair shop</h2>
-                <p>Tora Tech was my computer and phone repair business. This is the till software I wrote for it in Java, covering a sale from typing in the job to printing the receipt and opening the cash drawer.</p>
+                <p>Tora Tech was my computer and phone repair business. This is the till software I wrote for it in Java. The shop used it day to day for customer jobs and sales. It covers a sale from typing in the job to printing the receipt and opening the cash drawer.</p>
                 <h3>Making a sale</h3>
                 <p>A sale can be done entirely from the keyboard:</p>
                 <ul>
@@ -97,6 +97,7 @@
                 <p>After printing, it sends the printer the raw commands to cut the paper and open the cash drawer.</p>
                 <h3>Under the hood</h3>
                 <p>The interface is built with Swing, including my own currency field, payment dialog and item list. Prices are stored as whole pence, which avoids the rounding errors that come with decimals. The receipt number is saved after each sale, so numbering carries on after a restart.</p>
+                <p>The till also used SQLite. That code was not pushed to GitHub before the shop closed, so you will not find it in the repository.</p>
             </div>
         </section>
 
