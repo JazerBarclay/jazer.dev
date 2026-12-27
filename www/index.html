@@ -178,6 +178,12 @@
 
                         <label for="form_message">Your Message:</label>
                         <textarea id="form_message" name="message"></textarea>
+
+                        <!-- Spam trap: hidden from people, filled in by bots -->
+                        <div style="position: absolute; left: -9999px;" aria-hidden="true">
+                            <label for="form_website">Leave this field empty:</label>
+                            <input id="form_website" type="text" name="website" tabindex="-1" autocomplete="off" />
+                        </div>
                         
                         <input class="button" type="submit" id="submit" name="submit" value="Send" />
                     </form>
@@ -232,7 +238,8 @@
                 let data = {
                     'name': document.querySelector('#form_name').value,
                     'email': document.querySelector('#form_email').value,
-                    'message': document.querySelector('#form_message').value.replace(/(?:\r\n|\r|\n)/g, '<br>')
+                    'message': document.querySelector('#form_message').value.replace(/(?:\r\n|\r|\n)/g, '<br>'),
+                    'website': document.querySelector('#form_website').value
                 }
 
                 // If required data is missing, return with default action

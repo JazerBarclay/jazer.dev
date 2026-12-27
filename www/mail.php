@@ -20,6 +20,24 @@
         return;
     }
 
+    // Spam trap: the form always sends this field, so if it is missing the form was skipped
+    if( !isset($_POST['website']) ) {
+        echo json_encode(array(
+            'error'=> true,
+            'message' => 'Error sending message'
+        ));
+        return;
+    }
+
+    // Spam trap: only bots fill this in, so drop the message but report success
+    if( $_POST['website'] !== '' ) {
+        echo json_encode(array(
+            'success'=> true,
+            'message' => 'Message sent successfully'
+        ));
+        return;
+    }
+
     // Email template
     $message = "<b>Name : </b>". $name . "<br>";
     $message .= "<b>Email Address : </b>" . $email . "<br>";
