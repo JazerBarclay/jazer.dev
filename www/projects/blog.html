@@ -74,8 +74,6 @@
                 <div id="hero-extra">
                     <p>
                         <a href="https://github.com/JazerBarclay/jazer.dev" target="_blank">View Code on Github</a>
-                        <br>
-                        <a href="#">Live Demo</a>
                     </p>
                 </div>
             </div>
@@ -83,7 +81,26 @@
 
         <section id="study">
             <div class="container">
-                <h2>How's that for a slice of fried bread!</h2>
+                <h2>Building a blog from the database up</h2>
+                <p>This project is my own blog, split into three parts: a PostgreSQL database, an Express API and a React front-end. I started it in February 2021 and worked on it through to September that year.</p>
+                <figure class="study-figure">
+                    <img src="../assets/images/blog.png" alt="Blog home page with a profile picture, the name Jazer Barclay and one post about hardening an Ubuntu server" width="1000" height="811" loading="lazy" />
+                    <figcaption>The blog home page, listing published posts</figcaption>
+                </figure>
+                <h3>The API</h3>
+                <p>The API is a NodeJS and Express server with routes for posts and users. Each route is split into a router, a controller and a service, which keeps the SQL apart from the request handling.</p>
+                <ul>
+                    <li>Visitors only see published posts, while the admin account can also see drafts</li>
+                    <li>Creating, editing and deleting posts is limited to the admin account</li>
+                    <li>Logging in returns a signed token that expires after an hour, and passwords are hashed with bcrypt</li>
+                    <li>Every query is parameterised, so user input is never joined into the SQL</li>
+                </ul>
+                <h3>The front-end</h3>
+                <p>The React app has a list of posts and a page for each one, with the post's slug as its address. Posts are written in Markdown, including GitHub style tables and task lists, and turned into HTML in the browser.</p>
+                <h3>Hosting</h3>
+                <p>I set it up to run on my own Ubuntu server. NGINX sits in front, sends each subdomain to the right place and redirects HTTP to HTTPS. One wildcard certificate from Let's Encrypt covers every subdomain.</p>
+                <h3>What is unfinished</h3>
+                <p>The database also has tables for comments, images and featured posts. The API does not use them yet.</p>
             </div>
         </section>
 
