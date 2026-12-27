@@ -74,8 +74,6 @@
                 <div id="hero-extra">
                     <p>
                         <a href="https://github.com/JazerBarclay/tora-tech-pos" target="_blank">View Code on Github</a>
-                        <br>
-                        <a href="https://github.com/JazerBarclay/tora-tech-pos/releases">View Latest Release</a>
                     </p>
                 </div>
             </div>
@@ -83,7 +81,22 @@
 
         <section id="study">
             <div class="container">
-                <h2>How's that for a slice of fried bread!</h2>
+                <h2>A till for a repair shop</h2>
+                <p>Tora Tech was my computer and phone repair business. This is the till software I wrote for it in Java, covering a sale from typing in the job to printing the receipt and opening the cash drawer.</p>
+                <h3>Making a sale</h3>
+                <p>A sale can be done entirely from the keyboard:</p>
+                <ul>
+                    <li>Type the item or job, press enter, then type the price and press enter again</li>
+                    <li>Repeat for each item while the total updates</li>
+                    <li>Press enter on an empty line to take payment</li>
+                    <li>Enter the cash received, and the till shows the change to give</li>
+                </ul>
+                <p>If the cash entered does not cover the total, the till says so and asks again.</p>
+                <h3>Talking to the hardware</h3>
+                <p>The till prints to an 80mm receipt printer. Each receipt is laid out in plain text, 48 characters wide, with long item names wrapped to keep the prices lined up.</p>
+                <p>After printing, it sends the printer the raw commands to cut the paper and open the cash drawer.</p>
+                <h3>Under the hood</h3>
+                <p>The interface is built with Swing, including my own currency field, payment dialog and item list. Prices are stored as whole pence, which avoids the rounding errors that come with decimals. The receipt number is saved after each sale, so numbering carries on after a restart.</p>
             </div>
         </section>
 
