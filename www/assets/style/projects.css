@@ -393,6 +393,50 @@ ul {
 
 #study {
   min-height: 50vh;
+  padding: 4rem 32px 6rem 32px;
+}
+
+#study .container {
+  max-width: 760px;
+}
+
+#study h2 {
+  margin-top: 0;
+  line-height: 1.2em;
+}
+
+#study h3 {
+  font-size: 1.4em;
+  margin-top: 3rem;
+  margin-bottom: .5rem;
+}
+
+#study p, #study li {
+  line-height: 1.8rem;
+}
+
+#study ul {
+  padding-left: 1.4rem;
+}
+
+#study li {
+  margin: .4rem 0;
+}
+
+.study-figure {
+  margin: 2.5rem 0;
+}
+
+.study-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.study-figure figcaption {
+  margin-top: .8rem;
+  font-size: .85rem;
+  color: var(--alternate-color);
 }
 
 
@@ -423,5 +467,40 @@ ul {
   :root {
       --max-width: 1200px;
       --global-padding: 64px;
+  }
+}
+
+/* Stack the hero on phones */
+@media only screen and (max-width: 600px) {
+  .hero-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-gap: 1rem;
+    height: auto;
+    max-height: none;
+    padding-top: 25vh;
+    align-self: start;
+    align-content: start;
+  }
+
+  #hero h1 {
+    font-size: 2.2em;
+  }
+
+  #hero-subtitle {
+    min-height: 9.5rem;
+  }
+
+  #hero-detail h3 {
+    margin-top: 0;
+    font-size: 1.4em;
+  }
+
+  #hero-description {
+    max-width: none;
+  }
+
+  #hero p {
+    margin: 0;
   }
 }
