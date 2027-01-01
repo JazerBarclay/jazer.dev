@@ -82,7 +82,7 @@
         <section id="study">
             <div class="container">
                 <h2>Who owes who?</h2>
-                <p>Someone always pays upfront, someone always forgets, and after a few rounds nobody remembers what was fair. Tallie Up keeps the running total so the group does not have to. I started it in 2026 and am still building it.</p>
+                <p>Someone always pays upfront, someone always forgets, and after a few rounds nobody remembers what was fair. Tallie Up keeps the running total so the group does not have to. I started it in 2026, and it is now close to its app store release.</p>
                 <h3>How it works</h3>
                 <ul>
                     <li>Create a circle for a trip, a shared home or a night out, and invite people to it</li>
@@ -94,8 +94,14 @@
                 <p>A circle also has its own unit. That can be a currency such as pounds or euros, or something made up, like beers or festival tokens. The unit is fixed once the circle is created, so old entries always keep their meaning.</p>
                 <h3>A history people can trust</h3>
                 <p>Expenses are not quietly edited after the fact. A correction is added as a new entry, so everyone can see what changed and how the balance was reached.</p>
-                <h3>Building it</h3>
-                <p>The app is written in TypeScript with React Native, for both iOS and Android. Supabase provides the accounts and a PostgreSQL database, with access rules in the database itself so people can only reach their own circles. Automated tests cover the logic and the main journeys through the app.</p>
+                <h3>Balances and direct debts</h3>
+                <p>A circle has to answer two questions: how does each person stand overall, and who should pay whom? Tallie Up works out both from the same history, so the group balance and the direct debts between people always come from the same entries.</p>
+                <h3>Working offline</h3>
+                <p>Costs get added on trains, in basements and abroad without data, so the app is offline first. Changes are saved on the phone straight away. A sync engine then sends them when there is a connection and brings in what everyone else has added.</p>
+                <h3>Built to change safely</h3>
+                <p>I use agentic workflows to build Tallie Up, and they need firm boundaries to be reliable. Requirements documents anchor what the app should do. Unit tests and automated end-to-end tests then lock in that behaviour, so new features can be added without breaking what already works.</p>
+                <h3>Under the hood</h3>
+                <p>The app is written in TypeScript with React Native, for both iOS and Android. Supabase provides the accounts and a PostgreSQL database, with access rules in the database itself so people can only reach their own circles.</p>
             </div>
         </section>
 
