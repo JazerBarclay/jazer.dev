@@ -563,7 +563,7 @@ header {
 }
 
 /* Last Vertical Rule */
-#vr5::after {
+#vr7::after {
     display: block;
     content: "";
     position: relative;
@@ -581,16 +581,22 @@ header {
 #vr3 { grid-area: vr3; }
 #vr4 { grid-area: vr4; }
 #vr5 { grid-area: vr5; }
+#vr6 { grid-area: vr6; }
+#vr7 { grid-area: vr7; }
 
 #header1 { grid-area: header1; }
 #header2 { grid-area: header2; }
 #header3 { grid-area: header3; }
 #header4 { grid-area: header4; }
+#header5 { grid-area: header5; }
+#header6 { grid-area: header6; }
 
 #card1 { grid-area: card1; }
 #card2 { grid-area: card2; }
 #card3 { grid-area: card3; }
 #card4 { grid-area: card4; }
+#card5 { grid-area: card5; }
+#card6 { grid-area: card6; }
 
 #more-projects { grid-area: more; }
 #more-projects svg { display: none; }
@@ -612,6 +618,12 @@ header {
     "header4"
     "card4"
     "vr5"
+    "header5"
+    "card5"
+    "vr6"
+    "header6"
+    "card6"
+    "vr7"
     "more"
 }
 
@@ -1205,17 +1217,21 @@ footer p {
     }
 
     #card1:hover + .title a,
-    #card3:hover + .title a { transform: translateX(-1rem); color: var(--primary-color); }
+    #card3:hover + .title a,
+    #card5:hover + .title a { transform: translateX(-1rem); color: var(--primary-color); }
 
     #card1:hover + .title > p,
-    #card3:hover + .title > p { transform: translateX(-1rem); }
+    #card3:hover + .title > p,
+    #card5:hover + .title > p { transform: translateX(-1rem); }
 
 
     #card2:hover + .title a,
-    #card4:hover + .title a { transform: translateX(1rem); color: var(--primary-color); }
+    #card4:hover + .title a,
+    #card6:hover + .title a { transform: translateX(1rem); color: var(--primary-color); }
 
     #card2:hover + .title > p,
-    #card4:hover + .title > p { transform: translateX(1rem); }
+    #card4:hover + .title > p,
+    #card6:hover + .title > p { transform: translateX(1rem); }
     
     .card {
         width: 100%;
@@ -1233,7 +1249,7 @@ footer p {
     }
 
     #vr1 { align-self: end; height: 80%; }
-    #vr5::after { top: 100%; }
+    #vr7::after { top: 100%; }
 
 
     #more-projects {
@@ -1276,7 +1292,7 @@ footer p {
         padding: 60px 0;
         grid-gap: 0 1rem;
         grid-template-columns: 1fr var(--global-padding) minmax(auto, 575px) minmax(auto, 230px) minmax(auto, 575px) var(--global-padding) 1fr;
-        grid-template-rows: .1fr .6fr .3fr .6fr .3fr .6fr .3fr .6fr .3fr .6fr;
+        grid-template-rows: .1fr .6fr .3fr .6fr .3fr .6fr .3fr .6fr .3fr .6fr .3fr .6fr .3fr .6fr;
         grid-template-areas:
             ".     .       head    .       .       .       .    "
             ".     .       .       vr1     card1   card1   card1"
@@ -1287,7 +1303,11 @@ footer p {
             ".     header3 header3 header3 card3   card3   card3"
             "card4 card4   card4   vr4     card3   card3   card3"
             "card4 card4   card4   header4 header4 header4 .    "
-            "card4 card4   card4   vr5     more    more       .    "
+            "card4 card4   card4   vr5     card5   card5   card5"
+            ".     header5 header5 header5 card5   card5   card5"
+            "card6 card6   card6   vr6     card5   card5   card5"
+            "card6 card6   card6   header6 header6 header6 .    "
+            "card6 card6   card6   vr7     more    more    .    "
             ".     .       .       .       .       .       .    ";
     }
 }
