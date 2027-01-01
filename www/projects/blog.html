@@ -51,7 +51,7 @@
 
         <section id="hero">
             <figure id="hero-image-container">
-                <img id="hero-image" class="parallax" src="../assets/images/fullstack.png" />
+                <img id="hero-image" src="../assets/images/fullstack.png" />
             </figure>
 
             <div id="hero-title" class="hero-layout container">
@@ -109,49 +109,6 @@
         <script src="../assets/scripts/app.js"></script>
         <script src="../assets/scripts/nav.js"></script>
         <script src="../assets/scripts/theme.js"></script>
-        <!-- <script src="../assets/scripts/parallax.js"></script> -->
-
-        <script>
-
-            // Add some parallax
-            // ====================
-            const heroImage = document.querySelector("#hero-image");
-            
-            let time = Date.now();
-            let wait = 2;
-
-            // Create the translate3d function
-            function setTranslate(xPos, yPos, el) {
-                el.style.transform = "translate3d(" + xPos + ", " + yPos + "px, 0)";
-            }
-
-            // Add event Listenter to Window
-            window.addEventListener("DOMContentLoaded", scrollLoop, false);
-
-            // Define position variables
-            let xScrollPosition;
-            let yScrollPosition;
-
-            // Scroll function
-            function scrollLoop() {
-
-                if ((time + wait - Date.now()) < 0) {
-                    time = Date.now();
-
-                    xScrollPosition = window.pageXOffset;
-                    yScrollPosition = window.pageYOffset;
-                    //   (((window.scrollY/window.innerHeight)*100)/2);
-
-                    // We only change the Y variable
-                    setTranslate(0, (yScrollPosition) * 0.5, heroImage);
-                }
-                
-                // We use requestAnimationFrame to target the GPU instead of the CPU
-                requestAnimationFrame(scrollLoop);
-            }
-
-
-        </script>
 
     </body>
 </html>
